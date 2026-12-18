@@ -4,7 +4,7 @@ import android.app.Application
 import androidx.annotation.DrawableRes
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.gatobolso.incus_admin.R
+import com.gatobolso.incusdroid.R
 import com.gatobolso.incus_admin.core.AppContainer
 import com.gatobolso.incus_admin.core.model.ServerProfile
 import com.gatobolso.incus_admin.core.network.ApiResult

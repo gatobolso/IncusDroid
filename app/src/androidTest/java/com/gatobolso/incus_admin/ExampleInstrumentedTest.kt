@@ -11,6 +11,6 @@ class ExampleInstrumentedTest {
     @Test
     fun useAppContext() {
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.gatobolso.incus_admin", appContext.packageName)
+        assertEquals("com.gatobolso.incusdroid", appContext.packageName)
     }
 }

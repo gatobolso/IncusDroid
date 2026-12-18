@@ -67,7 +67,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.gatobolso.incus_admin.R
+import com.gatobolso.incusdroid.R
 import com.gatobolso.incus_admin.core.model.CertSource
 import com.gatobolso.incus_admin.core.model.ServerProfile
 import com.gatobolso.incus_admin.core.security.CertUtils

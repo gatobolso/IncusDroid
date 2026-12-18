@@ -111,6 +111,7 @@ class IncusBackupManager(
 
     suspend fun tryAutoMigrateOldPackages(): Int = withContext(Dispatchers.IO) {
         val possiblePackageNames = listOf(
+            "com.gatobolso.incus_admin",
             "com.example.myapplication",
             "com.example.incus_admin",
             "com.gatobolso.myapplication",

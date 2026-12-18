@@ -81,7 +81,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.gatobolso.incus_admin.R
+import com.gatobolso.incusdroid.R
 import com.gatobolso.incus_admin.core.model.AppThemeMode
 import com.gatobolso.incus_admin.core.network.EventsConnectionState
 import com.gatobolso.incus_admin.core.network.IncusEventMessage

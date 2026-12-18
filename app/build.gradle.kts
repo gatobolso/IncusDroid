@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.gatobolso.incus_admin"
+    namespace = "com.gatobolso.incusdroid"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.gatobolso.incus_admin"
+        applicationId = "com.gatobolso.incusdroid"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

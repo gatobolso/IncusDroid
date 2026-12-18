@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Incus Admin"
+rootProject.name = "IncusDroid"
 include(":app")

@@ -2,7 +2,6 @@ package com.gatobolso.incus_admin.feature.workspace
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -188,7 +187,6 @@ fun EditableKeyValueSection(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun KeyValueEntryDialog(
     title: String,
@@ -417,7 +415,6 @@ fun EditableDevicesSection(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun DeviceEditorDialog(
     title: String,
@@ -516,7 +513,6 @@ private fun DeviceEditorDialog(
     )
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ProfileSelectorChips(
     availableProfiles: List<String>,
@@ -560,7 +556,6 @@ fun ProfileSelectorChips(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CreateInstanceDialog(
     availableImages: List<IncusImage>,

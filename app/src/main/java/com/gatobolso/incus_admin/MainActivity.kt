@@ -354,7 +354,7 @@ class MainActivity : ComponentActivity() {
                         val project = Uri.decode(backStackEntry.arguments?.getString("project").orEmpty())
                         val instanceName = Uri.decode(backStackEntry.arguments?.getString("instanceName").orEmpty())
                         val detailViewModel: InstanceDetailViewModel = viewModel(
-                            key = "instance_${serverId}_${project}_${instanceName}"
+                            key = "instance_${serverId}_${project}_$instanceName"
                         )
                         LaunchedEffect(serverId, project, instanceName) {
                             detailViewModel.bind(serverId, project, instanceName)

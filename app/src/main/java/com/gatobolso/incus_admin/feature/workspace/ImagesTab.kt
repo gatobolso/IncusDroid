@@ -3,7 +3,6 @@ package com.gatobolso.incus_admin.feature.workspace
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -254,7 +253,6 @@ fun ImagesTab(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ImageItemCard(
     image: IncusImage,
@@ -419,7 +417,6 @@ private fun ImageItemCard(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PullRemoteImageDialog(
     onDismiss: () -> Unit,

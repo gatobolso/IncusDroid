@@ -402,7 +402,7 @@ private fun StatusRow(label: String, count: Int, dotColor: Color) {
             Spacer(modifier = Modifier.width(8.dp))
             Text(label, style = MaterialTheme.typography.bodyMedium)
         }
-        Text("$count", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
+        Text(count.toString(), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
     }
 }
 

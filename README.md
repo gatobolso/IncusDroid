@@ -1,4 +1,4 @@
-# Incus Admin (Incus Mobile)
+# IncusDroid
 
 Cliente nativo de Android construido con **Kotlin** y **Jetpack Compose (Material 3)** para administrar servidores y clústeres [Incus](https://linuxcontainers.org/incus/) de forma segura mediante autenticación **mTLS** y verificación **TOFU** (*Trust On First Use*).
 

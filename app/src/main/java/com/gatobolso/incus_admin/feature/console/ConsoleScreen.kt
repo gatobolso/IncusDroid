@@ -31,6 +31,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.DesktopWindows
 import androidx.compose.material.icons.filled.ErrorOutline
@@ -38,7 +39,6 @@ import androidx.compose.material.icons.filled.FitScreen
 import androidx.compose.material.icons.filled.Keyboard
 import androidx.compose.material.icons.filled.Mouse
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Send
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Terminal
 import androidx.compose.material.icons.filled.TextFields
@@ -152,7 +152,7 @@ fun ConsoleScreen(
             wv.requestFocus()
             evalJs("window.termFocus && window.termFocus();")
             val imm = context.getSystemService(InputMethodManager::class.java)
-            imm?.showSoftInput(wv, InputMethodManager.SHOW_IMPLICIT)
+            imm?.showSoftInput(wv, 0)
         }
     }
 
@@ -801,7 +801,7 @@ private fun VgaSendTextDialog(
                 onClick = { onSend(text, sendEnter) },
                 enabled = text.isNotEmpty() || sendEnter
             ) {
-                Icon(Icons.Default.Send, null, Modifier.size(16.dp))
+                Icon(Icons.AutoMirrored.Filled.Send, null, Modifier.size(16.dp))
                 Spacer(Modifier.width(6.dp))
                 Text("Enviar")
             }

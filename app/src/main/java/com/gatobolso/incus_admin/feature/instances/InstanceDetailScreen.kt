@@ -513,7 +513,6 @@ fun InstanceDetailScreen(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class, ExperimentalMaterial3Api::class)
 @Composable
 private fun SummaryTab(
     instance: IncusInstance,

@@ -12,7 +12,6 @@ import com.gatobolso.incus_admin.core.model.DecodedTrustToken
 import com.gatobolso.incus_admin.core.model.ServerCertInfo
 import com.gatobolso.incus_admin.core.model.ServerProfile
 import com.gatobolso.incus_admin.core.network.ApiResult
-import com.gatobolso.incus_admin.core.network.IncusApiClient
 import com.gatobolso.incus_admin.core.network.IncusHttpClientFactory
 import com.gatobolso.incus_admin.core.network.IncusProject
 import com.gatobolso.incus_admin.core.network.IncusServerInfo
@@ -609,7 +608,6 @@ class ServerViewModel(application: Application) : AndroidViewModel(application) 
     }
 
     override fun onCleared() {
-        super.onCleared()
         cleanupPendingAlias()
     }
 }

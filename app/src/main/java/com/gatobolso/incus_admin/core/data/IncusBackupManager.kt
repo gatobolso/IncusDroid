@@ -11,7 +11,6 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
-import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
@@ -131,7 +130,7 @@ class IncusBackupManager(
                 if (oldDsFile.exists()) {
                     val rawBytes = oldDsFile.readBytes()
                     val textContent = String(rawBytes, Charsets.ISO_8859_1)
-                    val jsonMatch = Regex("\\[\\s*\\{.*\"baseUrl\".*\\}\\s*\\]", RegexOption.DOT_MATCHES_ALL)
+                    val jsonMatch = Regex("\\[\\s*\\{.*\"baseUrl\".*\\}\\s*]", RegexOption.DOT_MATCHES_ALL)
                         .find(textContent)?.value
                     if (jsonMatch != null) {
                         val servers = runCatching {

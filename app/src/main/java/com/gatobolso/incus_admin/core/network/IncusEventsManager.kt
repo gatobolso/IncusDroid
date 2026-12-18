@@ -14,10 +14,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import kotlinx.serialization.decodeFromString
 import okhttp3.Response
 import okhttp3.WebSocket
 import okhttp3.WebSocketListener
+import kotlin.time.Duration.Companion.milliseconds
 
 enum class EventsConnectionState {
     DISCONNECTED,
@@ -146,7 +146,7 @@ class IncusEventsManager(
         val delayMs = (2000L shl (reconnectAttempt - 1).coerceAtMost(3)).coerceAtMost(15_000L)
         reconnectJob?.cancel()
         reconnectJob = scope.launch {
-            delay(delayMs)
+            delay(delayMs.milliseconds)
             synchronized(this@IncusEventsManager) {
                 if (gen == generation && activeServer?.id == server.id) {
                     connectInternal(server)

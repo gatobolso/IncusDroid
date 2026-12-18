@@ -98,6 +98,7 @@ fun StorageTab(
     bucketKeys: Map<String, List<IncusStorageBucketKey>>,
     isRefreshing: Boolean,
     onRefresh: () -> Unit,
+    modifier: Modifier = Modifier,
     onCreatePool: (name: String, driver: String, source: String?, size: String?, description: String) -> Unit = { _, _, _, _, _ -> },
     onUpdatePool: (poolName: String, description: String, config: Map<String, String>) -> Unit = { _, _, _ -> },
     onDeletePool: (poolName: String) -> Unit = {},
@@ -110,8 +111,7 @@ fun StorageTab(
     onUpdateBucket: (poolName: String, bucketName: String, description: String, config: Map<String, String>) -> Unit = { _, _, _, _ -> },
     onDeleteBucket: (poolName: String, bucketName: String) -> Unit = { _, _ -> },
     onCreateBucketKey: (poolName: String, bucketName: String, keyName: String, role: String, description: String, onCreated: (IncusStorageBucketKey) -> Unit) -> Unit = { _, _, _, _, _, _ -> },
-    onDeleteBucketKey: (poolName: String, bucketName: String, keyName: String) -> Unit = { _, _, _ -> },
-    modifier: Modifier = Modifier
+    onDeleteBucketKey: (poolName: String, bucketName: String, keyName: String) -> Unit = { _, _, _ -> }
 ) {
     when (selectedSubTab) {
         WorkspaceTab.STORAGE_VOLUMES -> StorageVolumesContent(
@@ -1109,7 +1109,7 @@ private fun BucketKeysDialog(
 
     fun copy(label: String, text: String) {
         val cm = context.getSystemService(ClipboardManager::class.java)
-        cm?.primaryClip = ClipData.newPlainText(label, text)
+        cm?.setPrimaryClip(ClipData.newPlainText(label, text))
     }
 
     AlertDialog(
